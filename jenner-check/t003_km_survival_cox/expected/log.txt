@@ -1,0 +1,181 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library ADS assigned path=./ads.
+NOTE: DATA ads.adsl
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote ads.adsl (24 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ads.adtte
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote ads.adtte (24 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT trtp defined (2 ranges).
+NOTE: PROC SQL 
+
+NOTE: Macro variable TRTMAX = 3
+NOTE: PROC SQL statement used.
+3
+NOTE: DATA adsl
+
+
+NOTE: Read 24 rows from ads.adsl.
+NOTE: Wrote adsl (48 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset BigN has 3 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 3 rows from BigN.
+NOTE: Wrote _null_ (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+12 12 24
+NOTE: DATA adtte
+
+
+NOTE: Read 24 rows from ads.adtte.
+NOTE: Wrote adtte (24 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table event0 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA dummy_cnsr
+
+
+NOTE: Wrote dummy_cnsr (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA event
+
+NOTE: Stream 1 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 3 processed 3 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote event (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: Read 2 rows from event.
+NOTE: Wrote _null_ (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+7 9
+58.3 75.0
+NOTE: ODS OUTPUT: QUARTILES -> quartiles
+NOTE: ODS OUTPUT: SURVIVALPLOT -> Survivalplot
+NOTE: ODS OUTPUT: HOMTESTS -> HomTests
+NOTE: PROC LIFETEST data=adtte
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: ODS OUTPUT: ProductLimitEstimates written to 'Survivalplot'.
+NOTE: ODS OUTPUT: HomTests written to 'HomTests'.
+NOTE: ODS OUTPUT: Quartiles written to 'quartiles'.
+NOTE: ODS plot written: lifetest_survival.spec.json
+NOTE: ODS plot written: survival_strata.spec.json
+NOTE: PROC LIFETEST completed.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from HomTests.
+NOTE: Wrote _null_ (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+0.0026
+NOTE: ODS OUTPUT: PARAMETERESTIMATES -> ParameterEstimates
+NOTE: PROC PHREG data=adtte
+
+NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json
+NOTE: PROC PHREG using Python wrapper
+NOTE: ODS OUTPUT: ParameterEstimates written to ParameterEstimates
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT point_ci defined (3 ranges).
+NOTE: DATA ParameterEstimates
+
+
+NOTE: Read 1 rows from ParameterEstimates.
+NOTE: Wrote ParameterEstimates (1 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from ParameterEstimates.
+NOTE: Wrote _null_ (1 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+0.16 (NE, NE)
+0.16
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from ParameterEstimates.
+NOTE: Wrote _null_ (1 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+0.0023
+NOTE: DATA summary
+
+
+NOTE: Wrote summary (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Progression-Free Survival — Kaplan-Meier Summary.
+NOTE: Option TITLE2 changed to Full Analysis Set.
+NOTE: PROC REPORT data=summary
+
+NOTE: PROC REPORT output 2 observations with 3 variables.
+
+NOTE: Read 2 rows from summary.
+NOTE: Wrote (console) (2 rows, 3 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hrline
+
+
+NOTE: Wrote hrline (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REPORT data=hrline
+
+NOTE: PROC REPORT output 3 observations with 2 variables.
+
+NOTE: Read 3 rows from hrline.
+NOTE: Wrote (console) (3 rows, 2 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

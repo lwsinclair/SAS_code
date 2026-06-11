@@ -1,0 +1,30 @@
+{
+    "_captured_at": "2026-06-12T00:45:00Z",
+    "_captured_run_id": "r_019eb7c361657b7197220bdd5be2bbc8",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+
+    "status": "ok",
+    "exit_code": 0,
+
+    "log_contains": [
+        "NOTE: Macro variable TRTMAX = 3",
+        "NOTE: Table level_1 created.",
+        "NOTE: Table level_2 created.",
+        "NOTE: Macro variable WIDTH_LIST = 40|20|20|20",
+        "NOTE: PROC REPORT output 12 observations with 4 variables."
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+
+    "output_contains": [
+        "Treatment-Emergent Adverse Events by SOC and Preferred Term",
+        "Gastrointestinal_disorders"
+    ],
+
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "bundle": "t003_km_survival_cox",
+    "source_file": "KM曲线.sas",
+    "source_blob_sha": "a4459a768af61be5d4e7397fc5581ae626f7a235",
+    "source_commit": "c7e0abc78b26b1dbf8060f1904bfd9447de2b0eb",
+    "tier": "real_data",
+    "notes": "Survival-analysis core behind the program's Kaplan-Meier figure (f-14-2-1-1). Keeps the program's own logic: per-arm event counts, PROC LIFETEST (method=KM, strata) for the survival curves / median survival / log-rank homogeneity test captured via ODS OUTPUT, the program's %point_CI formatting macro, and PROC PHREG (Cox model with treatment as a REF-coded class effect, ties=exact, robust sandwich variance) for the hazard ratio. Mock ads.adsl + ads.adtte (24 subjects, 2 arms, PFS times in months) substitute for the external study libname; the resulting statistics are clinically coherent (medians 33.1 vs 11.2 mo, log-rank chi-square 9.08 p=0.0026, HR 0.16 p=0.0023). The PROC TEMPLATE / PROC SGRENDER GTL plot and the external setup library (%Mstrtrtf2, %preview, figdat output) are not reproduced; this bundle exercises the statistical engine that feeds the figure. The figure-annotation numbers are summarised in two PROC REPORT listings (N + events; log-rank p, hazard ratio, Cox p)."
+}

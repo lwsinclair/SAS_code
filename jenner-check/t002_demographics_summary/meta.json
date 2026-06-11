@@ -1,0 +1,8 @@
+{
+    "bundle": "t002_demographics_summary",
+    "source_file": "人口学.sas",
+    "source_blob_sha": "ede6ceba77bc6e2659f97fa04a5f6ce733096bce",
+    "source_commit": "c7e0abc78b26b1dbf8060f1904bfd9447de2b0eb",
+    "tier": "real_data",
+    "notes": "Subject-level demographics & baseline characteristics table from the t-14-1-2-1 program. Keeps the program's own analysis: the PROC FORMAT value/invalue blocks for ordering and labelling, the %subject_level_means macro (PROC MEANS by arm for AGE/HEIGHT/WEIGHT/BMI with n/mean/std/median/Q1/Q3/min/max, dynamic decimal rounding via putn(round(...), cats(8,'.',raw)) and PROC TRANSPOSE), the %CountByCatVar macro for AGEGR1/SEX/ETHNIC/BMIGR1, and the PROC IML 2x2 linear solve for the REPORT column widths. Mock ads.adsl (12 subjects, 2 arms, labelled continuous vars) substitutes for the external study libname. The continuous per-arm statistics reproduce exactly (e.g. age mean(sd) 59.5(8.92)/58.5(9.40)). Substitutions vs upstream: setup-library calls and tabdat output library replaced with a direct PROC REPORT; 'array x _numeric_/_char_; do over x;' replaced by explicit numbered arrays; the %CountByCatVar GROUP BY rewritten to group on the source category column; PROC TRANSPOSE param label set explicitly from the variable name."
+}

@@ -1,0 +1,38 @@
+                             Stratified Permuted-Block Randomization (3:1, block length 4)                              
+                                        Allocation by treatment arm and stratum                                         
+
+                                                   The FREQ Procedure
+
+Table of dssta1_u by arm
+
+dssta1_u |     Control |Experimental |        Total
+---------+-------------+-------------+-------------
+1        |           2 |           6 |            8
+---------+-------------+-------------+-------------
+2        |           2 |           6 |            8
+---------+-------------+-------------+-------------
+Total    |           4 |          12 |           16
+
+                             Stratified Permuted-Block Randomization (3:1, block length 4)                              
+                                                Subject-level assignment                                                
+
+
+Randomization ID  Stratum  Treatment Arm
+----------------  -------  -------------
+R0001             1        Experimental
+R0002             1        Experimental
+R0003             1        Experimental
+R0004             1        Control
+R0005             1        Experimental
+R0006             1        Control
+R0007             1        Experimental
+R0008             1        Experimental
+R0009             2        Experimental
+R0010             2        Experimental
+R0011             2        Control
+R0012             2        Experimental
+R0013             2        Experimental
+R0014             2        Experimental
+R0015             2        Experimental
+R0016             2        Control
+

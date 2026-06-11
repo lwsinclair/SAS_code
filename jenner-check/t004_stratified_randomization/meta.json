@@ -1,0 +1,8 @@
+{
+    "bundle": "t004_stratified_randomization",
+    "source_file": "分层随机化.sas",
+    "source_blob_sha": "0e4bfebbc917a721750b1c4d43de2d7fdb548a7f",
+    "source_commit": "c7e0abc78b26b1dbf8060f1904bfd9447de2b0eb",
+    "tier": "real_data",
+    "notes": "Stratified permuted-block randomization. Keeps the program's own logic: sort enrolled subjects within stratum, count subjects per stratum (PROC SQL count distinct), derive blocks-per-stratum as ceil(N/4), generate permuted blocks per stratum with PROC PLAN under a fixed seed, merge the block sequence onto the subjects and assign the arm (3:1 allocation: block positions 1-3 -> Experimental, position 4 -> Control) via a PROC FORMAT lookup. Mock raw.ds2 (16 subjects, 2 strata) substitutes for the external study libname; the result is deterministic (fixed PROC PLAN seed) and balanced 3:1 per stratum. The terminal PROC EXPORT to xlsx is replaced with a PROC FREQ allocation check and a PROC PRINT of the subject-level assignment so the randomization result is visible in the listing."
+}

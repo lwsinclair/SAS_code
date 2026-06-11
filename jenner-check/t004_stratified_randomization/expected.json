@@ -1,0 +1,30 @@
+{
+    "_captured_at": "2026-06-12T01:20:00Z",
+    "_captured_run_id": "r_019eb7d293b47be0b423c51780ceb1fd",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+
+    "status": "ok",
+    "exit_code": 0,
+
+    "log_contains": [
+        "NOTE: Macro variable TOTN1 = 8",
+        "NOTE: Macro variable TOTN2 = 8",
+        "NOTE: PROC PLAN statement used.",
+        "NOTE: PROC FREQ statement used."
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+
+    "output_contains": [
+        "Stratified Permuted-Block Randomization (3:1, block length 4)",
+        "Randomization ID",
+        "R0001"
+    ],
+
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

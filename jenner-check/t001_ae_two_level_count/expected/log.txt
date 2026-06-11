@@ -1,0 +1,228 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library ADS assigned path=./ads.
+NOTE: DATA ads.adsl
+
+NOTE: Processing inline DATALINES (14 lines)
+
+NOTE: Read 14 rows from DATALINES.
+NOTE: Wrote ads.adsl (14 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ads.adae
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote ads.adae (16 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable TRTMAX = 3
+NOTE: PROC SQL statement used.
+3
+NOTE: DATA adsl
+
+
+NOTE: Read 14 rows from ads.adsl.
+NOTE: Wrote adsl (28 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset BigN has 3 observations and 2 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 3 rows from BigN.
+NOTE: Wrote _null_ (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+6 8 14
+NOTE: DATA screen_adae
+
+
+NOTE: Read 16 rows from ads.adae.
+NOTE: Wrote screen_adae (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from .
+NOTE: Wrote  (15 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA output_adae
+
+
+NOTE: Read 15 rows from screen_adae.
+NOTE: Wrote output_adae (30 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table level_1 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA level1ord
+
+
+NOTE: Read 11 rows from level_1.
+NOTE: Wrote level1ord (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 4 rows from .
+NOTE: Wrote  (4 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA level1ord
+
+
+NOTE: Read 4 rows from level1ord.
+NOTE: Wrote level1ord (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table level_2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA level2ord
+
+
+NOTE: Read 21 rows from level_2.
+NOTE: Wrote level2ord (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 8 rows from .
+NOTE: Wrote  (8 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA level2ord
+
+
+NOTE: Read 8 rows from level2ord.
+NOTE: Wrote level2ord (8 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA all
+
+
+NOTE: Read 11 rows from level_1.
+NOTE: Read 32 rows from level_2.
+NOTE: Wrote all (32 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 32 rows from .
+NOTE: Wrote  (32 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=all
+
+NOTE: Created 12 rows.
+NOTE: Output written to /tmp/work/work/2ba5aeea-531b-4ecb-9ea4-a19afc3d0a14/trans_all.avro.
+NOTE: DATA trans_all
+
+
+NOTE: Read 12 rows from trans_all.
+NOTE: Wrote trans_all (12 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table trans_all2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA trans_all3
+
+
+NOTE: Read 12 rows from trans_all2.
+NOTE: Wrote trans_all3 (12 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA final
+
+
+NOTE: Read 12 rows from trans_all3.
+NOTE: Wrote final (12 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=final
+
+NOTE: PROC CONTENTS: OUT=column_var created with 6 variables
+NOTE: PROC CONTENTS: data=final obs=12 vars=6 (NOPRINT)
+NOTE: DATA _null_
+
+
+NOTE: Read 6 rows from column_var.
+NOTE: Wrote _null_ (6 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+4
+1
+NOTE: PROC IML 
+
+
+NOTE: PROC IML elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: Read 2 rows from width.
+NOTE: Wrote _null_ (2 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA width
+
+
+NOTE: Wrote width (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable WIDTH_LIST = 40|20|20|20
+NOTE: Macro variable JUST_LIST = l|c|c|c
+NOTE: PROC SQL statement used.
+40|20|20|20
+l|c|c|c
+NOTE: PROC SORT data=final
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 12 rows from final.
+NOTE: Wrote final (12 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Treatment-Emergent Adverse Events by SOC and Preferred Term.
+NOTE: Option TITLE2 changed to Safety Population.
+NOTE: PROC REPORT data=final
+
+NOTE: PROC REPORT output 12 observations with 4 variables.
+
+NOTE: Read 12 rows from final.
+NOTE: Wrote (console) (12 rows, 4 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

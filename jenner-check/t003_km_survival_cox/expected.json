@@ -1,0 +1,30 @@
+{
+    "_captured_at": "2026-06-12T01:10:00Z",
+    "_captured_run_id": "r_019eb7d0a2e075f0baa4d30777a136b9",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+
+    "status": "ok",
+    "exit_code": 0,
+
+    "log_contains": [
+        "NOTE: Macro variable TRTMAX = 3",
+        "NOTE: PROC REPORT output 2 observations with 3 variables.",
+        "NOTE: PROC REPORT output 3 observations with 2 variables."
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+
+    "output_contains": [
+        "The LIFETEST Procedure",
+        "The PHREG Procedure",
+        "9.0807",
+        "Hazard Ratio (Cox)"
+    ],
+
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

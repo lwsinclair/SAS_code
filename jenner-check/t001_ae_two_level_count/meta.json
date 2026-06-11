@@ -1,0 +1,8 @@
+{
+    "bundle": "t001_ae_two_level_count",
+    "source_file": "两个层级计数表.sas",
+    "source_blob_sha": "af40e56676e1b79958a30061bd529879cd51be77",
+    "source_commit": "c7e0abc78b26b1dbf8060f1904bfd9447de2b0eb",
+    "tier": "real_data",
+    "notes": "Two-level (SOC -> Preferred Term) treatment-emergent AE incidence table from the t-14-3-1-2 program. Kept the program's full analysis pipeline: PROC FREQ BigN, PROC SQL count(distinct usubjid) at SOC and SOC*PT level, PROC TRANSPOSE to one column per arm, the %trtloop n(%) cell macro, and the PROC IML 2x2 linear solve that derives the REPORT column widths (40/20/20/20). Sample ads.adsl/ads.adae datasets (14 subjects, 16 AEs, 2 active arms) substitute for the external study libname. The external setup-library calls (%Mstrtrtf3, %footloop, %compare_tfl, tabdat/vtabdat output libraries, &line/&line2 style tokens) were replaced with a direct PROC REPORT so the table renders standalone."
+}

@@ -1,0 +1,29 @@
+{
+    "_captured_at": "2026-06-12T00:55:00Z",
+    "_captured_run_id": "r_019eb7c870127882a0b02ceed4154eda",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+
+    "status": "ok",
+    "exit_code": 0,
+
+    "log_contains": [
+        "NOTE: Macro variable TRTMAX = 3",
+        "NOTE: PROC MEANS statement used.",
+        "NOTE: PROC REPORT output 26 observations with 5 variables."
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+
+    "output_contains": [
+        "Demographics and Baseline Characteristics",
+        "59.5 (8.92)",
+        "67.75"
+    ],
+
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

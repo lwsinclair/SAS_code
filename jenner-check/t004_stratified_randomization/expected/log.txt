@@ -1,0 +1,65 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library RAW assigned path=./raw.
+NOTE: DATA raw.ds2
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote raw.ds2 (16 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ds2
+
+
+NOTE: Read 16 rows from raw.ds2.
+NOTE: Wrote ds2 (16 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 16 rows from .
+NOTE: Wrote  (16 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable TOTN1 = 8
+NOTE: Macro variable TOTN2 = 8
+NOTE: PROC SQL statement used.
+8 8
+2 2
+NOTE: PROC PLAN
+NOTE: Design written (8 rows, 2 columns)
+NOTE: PROC PLAN statement used.
+NOTE: PROC PLAN
+NOTE: Design written (8 rows, 2 columns)
+NOTE: PROC PLAN statement used.
+NOTE: DATA dummydata
+
+
+NOTE: Read 8 rows from hierBlk_export00.
+NOTE: Read 16 rows from hierBlk_export01.
+NOTE: Wrote dummydata (16 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT arm defined (2 ranges).
+NOTE: DATA final
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+NOTE: Option TITLE changed to Stratified Permuted-Block Randomization (3:1, block length 4).
+NOTE: Option TITLE2 changed to Allocation by treatment arm and stratum.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_dssta1_u_arm.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE2 changed to Subject-level assignment.
+NOTE: PROC PRINT data=final
+
+NOTE: PROC PRINT completed: 16 observations printed, 3 variables
